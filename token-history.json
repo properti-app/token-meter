@@ -682,5 +682,29 @@
     "usage_pct": 22,
     "reset_iso": "2026-12-02T12:17:00+07:00",
     "raw": "The user does not have a subscription. Usage: 22% of free weekly limit. Weekly limit resets Dec 2 at 12:17 PM WIB"
+  },
+  {
+    "checked_at_utc": "2026-12-01T09:58:09Z",
+    "usage_pct": 22,
+    "reset_iso": "2026-12-02T12:17:00+07:00",
+    "raw": "The user does not have a subscription. Usage: 22% of free weekly limit. Weekly limit resets Dec 2 at 12:17 PM WIB"
+  },
+  {
+    "checked_at_utc": "2026-12-01T12:57:19Z",
+    "usage_pct": 24,
+    "reset_iso": "2026-12-02T12:17:00+07:00",
+    "raw": "The user does not have a subscription. Usage: 24% of free weekly limit. Weekly limit resets Dec 2 at 12:17 PM WIB"
+  },
+  {
+    "checked_at_utc": "2026-12-02T00:58:42Z",
+    "usage_pct": 25,
+    "reset_iso": "2026-12-02T12:17:00+07:00",
+    "raw": "The user does not have a subscription. Usage: 25% of free weekly limit. Weekly limit resets Dec 2 at 12:17 PM WIB"
+  },
+  {
+    "checked_at_utc": "2026-12-02T03:56:06Z",
+    "usage_pct": 26,
+    "reset_iso": "2026-12-02T12:17:00+07:00",
+    "raw": "The user does not have a subscription. Usage: 26% of free weekly limit. Weekly limit resets Dec 2 at 12:17 PM WIB"
   }
 ]
