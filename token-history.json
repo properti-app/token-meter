@@ -760,5 +760,11 @@
     "usage_pct": 6,
     "reset_iso": "2026-12-09T12:17:00+07:00",
     "raw": "The user does not have a subscription. Usage: 6% of free weekly limit. Weekly limit resets Dec 9 at 12:17 PM WIB"
+  },
+  {
+    "checked_at_utc": "2026-12-04T03:56:19Z",
+    "usage_pct": 7,
+    "reset_iso": "2026-12-09T12:17:00+07:00",
+    "raw": "The user does not have a subscription. Usage: 7% of free weekly limit. Weekly limit resets Dec 9 at 12:17 PM WIB"
   }
 ]
