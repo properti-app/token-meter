@@ -1,11 +1,5 @@
 [
   {
-    "checked_at_utc": "2026-11-18T09:58:11Z",
-    "usage_pct": 1,
-    "reset_iso": "2026-11-25T12:17:00+07:00",
-    "raw": "The user does not have a subscription. Usage: 1% of free weekly limit. Weekly limit resets Nov 25 at 12:17 PM WIB"
-  },
-  {
     "checked_at_utc": "2026-11-18T12:57:35Z",
     "usage_pct": 4,
     "reset_iso": "2026-11-25T12:17:00+07:00",
@@ -898,5 +892,11 @@
     "usage_pct": 20,
     "reset_iso": "2026-12-23T12:29:00+07:00",
     "raw": "The user does not have a subscription. Usage: 20% of free weekly limit. Weekly limit resets Dec 23 at 12:29 PM WIB Additional tokens: 1% used (6.9B tokens left)"
+  },
+  {
+    "checked_at_utc": "2026-12-17T03:56:27Z",
+    "usage_pct": 22,
+    "reset_iso": "2026-12-23T12:29:00+07:00",
+    "raw": "The user does not have a subscription. Usage: 22% of free weekly limit. Weekly limit resets Dec 23 at 12:29 PM WIB Token tambahan: 1% digunakan (sisa 6,9 M token)"
   }
 ]
